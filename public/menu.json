@@ -105,7 +105,7 @@
     "cat": "Piadine Veggie",
     "price": 7,
     "name": "ZUMBA",
-    "ingredients": "Zucchine Grigliate, Bufala, Basilico, Pomodorini"
+    "ingredients": "Zucchine Grigliate, Bufala, Lattuga, Pomodorini"
   },
   {
     "cat": "Piadine Veggie",
@@ -141,7 +141,7 @@
     "cat": "Piadine Veggie",
     "price": 7,
     "name": "MEDITERRANEA",
-    "ingredients": "Crema di Radicchio, Verdure Grigliate, Pomodorini, Basilico"
+    "ingredients": "Crema di Radicchio, Verdure Grigliate, Pomodorini, Lattuga"
   },
   {
     "cat": "Piadine Speciali",
@@ -159,7 +159,7 @@
     "cat": "Piadine Speciali",
     "price": 8,
     "name": "DOP SPECIALE",
-    "ingredients": "Prosciutto crudo, Bufala, Basilico, Pomodorini, Panna acida"
+    "ingredients": "Prosciutto crudo, Bufala, Lattuga, Pomodorini"
   },
   {
     "cat": "Piadine Speciali",
